@@ -1,0 +1,11 @@
+{
+  "name": "daksh-gautam-portfolio",
+  "version": "1.0.0",
+  "description": "Premium Gen Z Portfolio for Daksh Gautam",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y http-server -p 3000"
+  },
+  "author": "Daksh Gautam",
+  "license": "ISC"
+}
